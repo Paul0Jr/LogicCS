@@ -1,7 +1,11 @@
 #Se João estudou e não estava com sono, então passou na prova e tirou nota alta
+#        ES && (NOT SO) => V && !F = F
+#        ES && (SO) => V && V = V
+#        NOT(ES) && SO =>  F && V = F
+#        NOT(ES) && NOT(SO) = F && !V = F
 
 # Proposições
-estudou = True
+estudou = False
 sono = False
 
 
@@ -32,3 +36,19 @@ parte4 = "tirou nota alta" if tirou_nota_alta else "não tirou nota alta"
 frase = f"Se {parte1} e {parte2}, então {parte3} e {parte4}."
 
 print(f"\n{frase}")
+
+
+""" 
+============================================================
+TABELA DE VALORAÇÃO
+ Regra: SE (estudou AND NOT com_sono) → (passou OR nota_alta)
+ ============================================================
+
+  estudou | com_sono | NOT sono | E ∧ ¬S | passou | nota_alta | P ∨ N
+ ---------|----------|----------|--------|--------|-----------|-------
+   False  |  False   |   True   | False  | False  |   False   | False
+   False  |   True   |  False   | False  | False  |   False   | False
+    True  |  False   |   True   |  True  |  True  |    True   |  True
+    True  |   True   |  False   | False  | False  |   False   | False
+============================================================
+"""
