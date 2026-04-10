@@ -52,3 +52,23 @@ TABELA DE VALORAÇÃO
     True  |   True   |  False   | False  | False  |   False   | False
 ============================================================
 """
+
+""""
+ESTUDOU |   NOT ESTUDOU  |  ESTUDOU E NOT ESTUDOU
+ TRUE           FALSE                FALSE
+ FALSE          TRUE                 FALSE
+  
+        Nenhuma interpretação viável
+"""
+
+""" 
+E
+STUDOU |   SONO   |  NOT SONO  | ESTUDOU -> NOT SONO
+ TRUE       FALSE       TRUE              TRUE
+ FALSE      TRUE        FALSE             FALSE
+ FALSE      FALSE       TRUE              TRUE
+ FALSE      TRUE        FALSE             TRUE
+
+        I(p) = F e I(q) = F, então (P->!Q) = T
+
+"""
